@@ -1,0 +1,13 @@
+JeffyCN libmali-next build of Arm's Vulkan window system integration layer
+(Wayland/X11 backends), shipped until it was replaced by the upstream layer
+with its VK_KHR_display backend. Kept as a rollback; nothing loads it here.
+
+To go back to it, as root:
+
+  cd /usr/share/vulkan/jeffycn-wsi-layer
+  cp aarch64-linux-gnu/libVkLayer_window_system_integration.so /usr/lib/aarch64-linux-gnu/
+  cp arm-linux-gnueabihf/libVkLayer_window_system_integration.so /usr/lib/arm-linux-gnueabihf/
+  cp VkLayer_window_system_integration.json /usr/share/vulkan/implicit_layer.d/
+
+For one app only, start it with DISABLE_WSI_LAYER=1 instead: libmali then
+presents by itself (FIFO only, no present wait).
