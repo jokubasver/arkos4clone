@@ -26,10 +26,6 @@
             {
                 "name": "VK_EXT_surface_maintenance1",
                 "spec_version": "1"
-            },
-            {
-                "name": "VK_KHR_surface_maintenance1",
-                "spec_version": "1"
             }
         ],
         "device_extensions": [
@@ -69,13 +65,6 @@
                 "spec_version": "1",
                 "entrypoints": [
                     "vkReleaseSwapchainImagesEXT"
-                ]
-            },
-            {
-                "name": "VK_KHR_swapchain_maintenance1",
-                "spec_version": "1",
-                "entrypoints": [
-                    "vkReleaseSwapchainImagesKHR"
                 ]
             },
             {
