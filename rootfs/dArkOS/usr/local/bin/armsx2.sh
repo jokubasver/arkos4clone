@@ -130,6 +130,9 @@ esac
 export SDL_VIDEODRIVER=kmsdrm
 export SDL_AUDIODRIVER=alsa
 export VK_ICD_FILENAMES=/opt/malisx2/malisx2.json
+# malisx2 presents by itself. The images' Vulkan WSI layer brings no speed here
+# and cannot create a swapchain on 4.4, which has no DMA-BUF heap.
+export DISABLE_WSI_LAYER=1
 export SDL_GAMECONTROLLERCONFIG="190000004b4800000011000000010000,GO-Super Gamepad,x:b2,a:b1,b:b0,y:b3,back:b12,start:b13,dpleft:b10,dpdown:b9,dpright:b11,dpup:b8,leftshoulder:b4,lefttrigger:b6,rightshoulder:b5,righttrigger:b7,leftstick:b14,rightstick:b15,leftx:a0,lefty:a1,rightx:a2,righty:a3,platform:Linux,"
 
 # Follow the ES language, as kodi.sh does: zh-CN switches ARMSX2's UI too.
